@@ -11,7 +11,7 @@ def menu():
 
 opcao = 1
 
-cotacoes = get_cotacao()
+cotacoes = get_cotacao('BRL')
 
 l_moedas = ['USD - Dólar', 'EUR - Euro', 'GBP - Libra']
 l_valores = [1 / cotacoes['USD'], 1 / cotacoes['EUR'], 1 / cotacoes['GBP']]
